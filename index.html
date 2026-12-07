@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva de Lugares — Palco Central</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho-principal">
+    <div class="identidade-evento">
+      <h1 class="titulo-evento">Cinepass</h1>
+    </div>
+
+    <nav aria-label="Navegação principal" class="navegacao-evento">
+      <ul class="lista-navegacao">
+        <li><a href="#secao-mapa">Mapa de Lugares</a></li>
+        <li><a href="#secao-resumo">Resumo da Reserva</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteudo-principal">
+    <section id="secao-mapa" class="area-mapa" aria-labelledby="titulo-mapa">
+      <div class="cabecalho-mapa">
+        <h2 id="titulo-mapa">Escolha seus assentos</h2>
+        <p class="instrucao-mapa">Clique em um assento disponível para selecionar ou remover.</p>
+      </div>
+
+      <figure class="indicador-palco" aria-label="Representação do palco">
+        <figcaption class="rotulo-palco">PALCO / TELA</figcaption>
+      </figure>
+
+      <aside class="legenda-assentos" aria-label="Legenda dos estados dos assentos">
+        <ul class="lista-legenda">
+          <li class="item-legenda">
+            <span class="amostra-assento disponivel" aria-hidden="true"></span>
+            <span>Disponível</span>
+          </li>
+          <li class="item-legenda">
+            <span class="amostra-assento selecionado" aria-hidden="true"></span>
+            <span>Selecionado</span>
+          </li>
+          <li class="item-legenda">
+            <span class="amostra-assento ocupado" aria-hidden="true"></span>
+            <span>Ocupado</span>
+          </li>
+        </ul>
+      </aside>
+
+    
+      
+<div id="mapa-assentos" class="mapa-assentos">
+
+    <div class="linha-assentos numeracao">
+        <span></span>
+        <span>1</span>
+        <span>2</span>
+        <span>3</span>
+        <span>4</span>
+        <span>5</span>
+        <span>6</span>
+        <span>7</span>
+        <span>8</span>
+        <span>9</span>
+        <span>10</span>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">G</span>
+        <button class="assento disponivel" data-assento="G1"></button>
+        <button class="assento disponivel" data-assento="G2"></button>
+        <button class="assento disponivel" data-assento="G3"></button>
+        <button class="assento disponivel" data-assento="G4"></button>
+        <button class="assento disponivel" data-assento="G5"></button>
+        <button class="assento disponivel" data-assento="G6"></button>
+        <button class="assento disponivel" data-assento="G7"></button>
+        <button class="assento disponivel" data-assento="G8"></button>
+        <button class="assento disponivel" data-assento="G9"></button>
+        <button class="assento disponivel" data-assento="G10"></button>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">F</span>
+        <button class="assento disponivel" data-assento="F1"></button>
+        <button class="assento disponivel" data-assento="F2"></button>
+        <button class="assento disponivel" data-assento="F3"></button>
+        <button class="assento disponivel" data-assento="F4"></button>
+        <button class="assento disponivel" data-assento="F5"></button>
+        <button class="assento disponivel" data-assento="F6"></button>
+        <button class="assento disponivel" data-assento="F7"></button>
+        <button class="assento disponivel" data-assento="F8"></button>
+        <button class="assento disponivel" data-assento="F9"></button>
+        <button class="assento disponivel" data-assento="F10"></button>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">E</span>
+        <button class="assento disponivel" data-assento="E1"></button>
+        <button class="assento disponivel" data-assento="E2"></button>
+        <button class="assento disponivel" data-assento="E3"></button>
+        <button class="assento disponivel" data-assento="E4"></button>
+        <button class="assento disponivel" data-assento="E5"></button>
+        <button class="assento disponivel" data-assento="E6"></button>
+        <button class="assento disponivel" data-assento="E7"></button>
+        <button class="assento disponivel" data-assento="E8"></button>
+        <button class="assento disponivel" data-assento="E9"></button>
+        <button class="assento disponivel" data-assento="E10"></button>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">D</span>
+        <button class="assento disponivel" data-assento="D1"></button>
+        <button class="assento disponivel" data-assento="D2"></button>
+        <button class="assento disponivel" data-assento="D3"></button>
+        <button class="assento disponivel" data-assento="D4"></button>
+        <button class="assento disponivel" data-assento="D5"></button>
+        <button class="assento disponivel" data-assento="D6"></button>
+        <button class="assento disponivel" data-assento="D7"></button>
+        <button class="assento disponivel" data-assento="D8"></button>
+        <button class="assento disponivel" data-assento="D9"></button>
+        <button class="assento disponivel" data-assento="D10"></button>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">C</span>
+        <button class="assento disponivel" data-assento="C1"></button>
+        <button class="assento disponivel" data-assento="C2"></button>
+        <button class="assento disponivel" data-assento="C3"></button>
+        <button class="assento disponivel" data-assento="C4"></button>
+        <button class="assento disponivel" data-assento="C5"></button>
+        <button class="assento disponivel" data-assento="C6"></button>
+        <button class="assento disponivel" data-assento="C7"></button>
+        <button class="assento disponivel" data-assento="C8"></button>
+        <button class="assento disponivel" data-assento="C9"></button>
+        <button class="assento disponivel" data-assento="C10"></button>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">B</span>
+        <button class="assento disponivel" data-assento="B1"></button>
+        <button class="assento disponivel" data-assento="B2"></button>
+        <button class="assento disponivel" data-assento="B3"></button>
+        <button class="assento disponivel" data-assento="B4"></button>
+        <button class="assento disponivel" data-assento="B5"></button>
+        <button class="assento disponivel" data-assento="B6"></button>
+        <button class="assento disponivel" data-assento="B7"></button>
+        <button class="assento disponivel" data-assento="B8"></button>
+        <button class="assento disponivel" data-assento="B9"></button>
+        <button class="assento disponivel" data-assento="B10"></button>
+    </div>
+
+    <div class="linha-assentos">
+        <span class="letra-fileira">A</span>
+        <button class="assento disponivel" data-assento="A1"></button>
+        <button class="assento disponivel" data-assento="A2"></button>
+        <button class="assento disponivel" data-assento="A3"></button>
+        <button class="assento disponivel" data-assento="A4"></button>
+        <button class="assento disponivel" data-assento="A5"></button>
+        <button class="assento disponivel" data-assento="A6"></button>
+        <button class="assento disponivel" data-assento="A7"></button>
+        <button class="assento disponivel" data-assento="A8"></button>
+        <button class="assento disponivel" data-assento="A9"></button>
+        <button class="assento disponivel" data-assento="A10"></button>
+    </div>
+
+</div>
+
+
+    </section>
+
+    <aside id="secao-resumo" class="painel-resumo" aria-labelledby="titulo-resumo">
+      <h2 id="titulo-resumo">Resumo da seleção</h2>
+
+      <section class="bloco-info" aria-label="Assentos escolhidos">
+        <h3>Assentos selecionados</h3>
+        <p id="mensagem-vazia" class="mensagem-vazia">Nenhum assento selecionado no momento.</p>
+        <ul id="lista-assentos-selecionados" class="lista-assentos-selecionados"></ul>
+      </section>
+
+      <dl class="totais-reserva">
+        <div class="linha-total">
+          <dt>Quantidade de assentos</dt>
+          <dd id="quantidade-assentos">0</dd>
+        </div>
+        <div class="linha-total destaque-total">
+          <dt>Preço total</dt>
+          <dd id="preco-total">R$ 0,00</dd>
+        </div>
+      </dl>
+
+      <div class="acoes-reserva">
+        <button type="button" id="btn-confirmar-reserva" class="botao-primario" disabled>
+          Confirmar reserva
+        </button>
+        <button type="button" id="btn-limpar-selecao" class="botao-secundario" disabled>
+          Limpar seleção
+        </button>
+      </div>
+
+      <p id="feedback-reserva" class="feedback-reserva" role="status" aria-live="polite"></p>
+    </aside>
+  </main>
+
+  <footer class="rodape-principal">
+    <p><footer>
+    <p>&copy; Feito por: Nicolas, Lívia, Hanna e Júlia</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
