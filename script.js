@@ -106,7 +106,7 @@ function clicarNoAssento(evento) {
   } else {
     if (assentosSelecionados.length >= LIMITE_MAXIMO) {
       textoFeedback.textContent = "Você só pode selecionar no máximo 6 assentos por reserva.";
-      textoFeedback.style.color = "red";
+      textoFeedback.style.color = "#ff9999";
       return;
     }
 
@@ -180,14 +180,15 @@ function mudarTipoIngresso(codigoAssento, novoTipo) {
 function confirmarReserva() {
   if (assentosSelecionados.length === 0) {
     textoFeedback.textContent = "Selecione pelo menos um assento antes de confirmar.";
-    textoFeedback.style.color = "red";
+    textoFeedback.style.color = "#ff9999";
+  
     return;
   }
 
   for (let i = 0; i < assentosSelecionados.length; i++) {
     if (assentosSelecionados[i].tipo === "") {
       textoFeedback.textContent = "Escolha o tipo de ingresso (Inteira ou Meia) para todos os assentos.";
-      textoFeedback.style.color = "red";
+      textoFeedback.style.color = "#ff9999";
       return;
     }
   }
@@ -227,7 +228,7 @@ function confirmarReserva() {
   atualizarResumo();
 
   textoFeedback.textContent = "Reserva confirmada com sucesso!";
-  textoFeedback.style.color = "green";
+  textoFeedback.style.color = "#86efac";
 }
 
 
@@ -262,3 +263,18 @@ function limparSelecao() {
 }
 
 btnLimpar.addEventListener("click", limparSelecao);
+
+// RF09 - Escolha de filmes e troca de sessões
+
+const seletorSessao = document.getElementById("select-sessao");
+
+function mudarSessao() {
+    sessaoAtual = seletorSessao.value;
+
+    limparSelecao();
+
+    secaoComprovante.hidden = true;
+    detalhesComprovante.innerHTML = "";
+}
+
+seletorSessao.addEventListener("change", mudarSessao);
