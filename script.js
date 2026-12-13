@@ -250,3 +250,15 @@ if (btnNovaReserva) {
     textoFeedback.textContent = "";
   });
  }
+// RF06 - Limpar seleção de assentos
+
+function limparSelecao() {
+    assentosSelecionados = [];
+
+    atualizarMapa();
+    atualizarResumo();
+
+    textoFeedback.textContent = "";
+}
+
+btnLimpar.addEventListener("click", limparSelecao);
