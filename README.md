@@ -99,6 +99,7 @@ O projeto foi desenvolvido sem frameworks ou bibliotecas externas.
 ```text
 ProjetoFinalWeb--CinePass/
 ├── docs/
+|   └── wireframe.png
 │   ├── DRI.md
 │   ├── planejamento-js.md
 │   ├── relatorio-testes.md
@@ -137,6 +138,7 @@ Não é necessário instalar dependências ou configurar um servidor.
 | [Planejamento JavaScript](docs/planejamento-js.md) | Organização dos dados, funções e lógica da aplicação. |
 | [Relatório de Validação e Testes](docs/relatorio-testes.md) | Testes realizados, problemas identificados, correções e resultados. |
 | [Wireframe inicial](docs/wireframe.png) | Planejamento inicial da estrutura visual da aplicação. |
+| [Wireframe final](docs/Wireframe%20de%20Sele%C3%A7%C3%A3o%20de%20Assentos%20Cinematogr%C3%A1ficos.png) | Representação da interface final da aplicação. |
 
 ## 10. Validação e testes
 
@@ -220,8 +222,10 @@ Os resultados detalhados estão disponíveis no relatório de testes.
 - [x] Correção das falhas identificadas.
 - [x] Validação da responsividade.
 - [x] Atualização da documentação principal.
-- [ ] Revisão final do wireframe.
-- [ ] Validação da aplicação publicada.
+- [x] Revisão final do wireframe.
+- [x] Validação da aplicação publicada.
+
+**Status: Projeto concluído.**
 
 ## 14. Considerações finais
 
