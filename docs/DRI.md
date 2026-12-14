@@ -11,7 +11,6 @@
 - **Data de criação:** 03/12/2026
 - **Última atualização:** 14/12/2026
 - **Versão:** 2.1
-- **Versão:** 2.0
 
 | Integrante | GitHub | Responsabilidade principal |
 |---|---|---|
