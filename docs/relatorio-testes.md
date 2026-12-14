@@ -198,8 +198,8 @@ As quatro falhas funcionais identificadas inicialmente foram corrigidas. O teste
 | Mensagens de erro e confirmação | Verificadas |
 | Erros de execução no console durante os testes | Nenhum observado |
 | Identificação dos campos de ingresso | Correção publicada |
-| Responsividade em dispositivos móveis | Aguardando validação específica |
-| Funcionamento no GitHub Pages | Aguardando validação da publicação |
+| Responsividade em dispositivos móveis | Verificada |
+| Funcionamento no GitHub Pages | Verificada |
 
 ---
 
