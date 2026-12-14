@@ -99,11 +99,11 @@ O projeto foi desenvolvido sem frameworks ou bibliotecas externas.
 ```text
 ProjetoFinalWeb--CinePass/
 ├── docs/
-|   └── wireframe.png
 │   ├── DRI.md
 │   ├── planejamento-js.md
 │   ├── relatorio-testes.md
-│   └── wireframe.png
+│   ├── wireframe.png
+│   └── Wireframe de Seleção de Assentos Cinematográficos.png
 ├── index.html
 ├── style.css
 ├── script.js
