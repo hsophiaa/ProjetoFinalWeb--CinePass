@@ -9,7 +9,8 @@
 - **Disciplina:** Desenvolvimento WEB I
 - **Professor:** Thomaz Maia
 - **Data de criação:** 03/12/2026
-- **Última atualização:** 13/12/2026
+- **Última atualização:** 14/12/2026
+- **Versão:** 2.1
 - **Versão:** 2.0
 
 | Integrante | GitHub | Responsabilidade principal |
@@ -66,7 +67,7 @@ Os arquivos HTML, CSS e JavaScript são mantidos separadamente, com indentação
 
 Não são utilizadas bibliotecas externas ou frameworks de CSS ou JavaScript.
 
-O projeto é mantido em um único repositório público no GitHub, com publicação prevista no GitHub Pages.
+O projeto é mantido em um único repositório público no GitHub e está publicado no GitHub Pages.
 
 ---
 
@@ -142,6 +143,7 @@ Os procedimentos, resultados e commits relacionados às correções estão regis
 - [Relatório de Validação e Testes](relatorio-testes.md)
 - [Wireframe inicial](wireframe.png)
 - [README do projeto](../README.md)
+- [Wireframe final](Wireframe%20de%20Sele%C3%A7%C3%A3o%20de%20Assentos%20Cinematogr%C3%A1ficos.png)
 
 ---
 
