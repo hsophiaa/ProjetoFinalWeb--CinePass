@@ -5,11 +5,25 @@ const LIMITE_MAXIMO = 6;
 const PRECO_INTEIRA = 32;
 const PRECO_MEIA = 16;
 
-// Todos os assentos começam vazios
+// Assentos inicialmente ocupados por sessão
 const ocupadosPorSessao = {
-  "14h": [],
-  "17h": [],
-  "20h": []
+    "14h": [
+        "A2", "A3", "B4", "B5", "B6",
+        "C2", "C7", "D4", "D5", "D8",
+        "E1", "E9", "F3", "F7", "G10"
+    ],
+
+    "17h": [
+        "A4", "A5", "B1", "B8", "C3",
+        "C4", "C9", "D2", "D7", "E5",
+        "E6", "F1", "F10", "G4", "G8"
+    ],
+
+    "20h": [
+        "A1", "A7", "B2", "B9", "C5",
+        "C6", "D1", "D9", "E3", "E4",
+        "F2", "F5", "G3", "G6", "G7"
+    ]
 };
 
 // Nomes dos filmes por horário
