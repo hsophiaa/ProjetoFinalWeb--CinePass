@@ -164,7 +164,7 @@ function atualizarResumo() {
     const li = document.createElement("li");
     li.innerHTML =
       "<strong>Assento " + item.assento + ":</strong> " +
-      "<select onchange=\"mudarTipoIngresso('" + item.assento + "', this.value)\">" +
+      "<select id=\"ingresso-" + item.assento + "\" name=\"ingresso-" + item.assento + "\" aria-label=\"Tipo de ingresso do assento " + item.assento + "\" onchange=\"mudarTipoIngresso('" + item.assento + "', this.value)\">" +
       "<option value=\"\" " + (item.tipo === "" ? "selected" : "") + ">Selecione...</option>" +
       "<option value=\"inteira\" " + (item.tipo === "inteira" ? "selected" : "") + ">Inteira (R$ 32,00)</option>" +
       "<option value=\"meia\" " + (item.tipo === "meia" ? "selected" : "") + ">Meia (R$ 16,00)</option>" +
